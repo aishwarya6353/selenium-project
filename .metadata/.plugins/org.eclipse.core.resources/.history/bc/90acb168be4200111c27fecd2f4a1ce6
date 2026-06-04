@@ -1,0 +1,28 @@
+package popup;
+import org.openqa.selenium.by;
+import org.openqa.selenium.chrome.chromedriver;
+  
+public class calenderwithouttextfield {
+	public static void main (string[]args) throws Interrupted exception{
+		chromeoptions options=new chromeoptions();
+		options.addarguments("disable-notifications");
+		chromedriver driver=new chromedriver(options);
+		driver.manage().window().maximize();
+		driver.get("https://www.easemytrip.com/");
+		Thread.sleep(2000);
+		driver.findelement(by.id("dvfarecal")).click();
+		Thread.sleep(2000);
+		driver.findelement(by.id("fiv_2_28/04/2026")).click();
+		Thread.sleep(2000);
+		driver.findelement(by.id("divrtncal")).click();
+		Thread.sleep(2000);
+		driver.findelement(by.id("img2nex")).click();
+		Thread.sleep(2000);
+		driver.findelement(by.id("img2nex")).click();
+		Thread.sleep(2000);
+		driver.findelement(by.id("img2nex")).click();
+		Thread.sleep(2000);
+		driver.findelement(by.id("fiv_3_26/08/2026")).click();
+		Thread.sleep(2000);
+	}
+}
